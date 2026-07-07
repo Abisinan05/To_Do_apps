@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ToDo" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_soft</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_soft</item>
+        <!-- পুরো অ্যাপের ডিফল্ট ব্যাকগ্রাউন্ড কালার -->
+        <item name="android:windowBackground">@color/bg_soft</item>
+
+    </style>
+
+    <style name="Theme.ToDo" parent="Base.Theme.ToDo" />
+</resources>

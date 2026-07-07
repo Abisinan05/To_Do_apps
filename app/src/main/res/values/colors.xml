@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_soft">#5C6BC0</color>      <!-- সফট নীল/ইনডিগো (App Bar-এর জন্য) -->
+    <color name="primary_dark">#3F51B5</color>
+    <color name="accent_soft">#FF80AB</color>       <!-- হালকা গোলাপি (FAB বাটনের জন্য) -->
+    <color name="bg_soft">#F4F6F9</color>           <!-- চোখের জন্য আরামদায়ক অফ-হোয়াইট ব্যাকগ্রাউন্ড -->
+    <color name="card_bg">#FFFFFF</color>           <!-- পিওর হোয়াইট (টাস্ক কার্ডের জন্য) -->
+    <color name="text_dark">#2C3E50</color>         <!-- সফট ডার্ক টেক্সট (কালো রঙের চেয়ে এটি চোখের জন্য ভালো) -->
+    <color name="text_muted">#7F8C8D</color>        <!-- হালকা ধূসর টেক্সট -->
+
+</resources>
